@@ -23,8 +23,4 @@ An interactive Power BI dashboard built to analyze retail sales and customer per
 
 ## 📸 Dashboard Preview
 
-![Dashboard](dashboard-preview.png)
-
-## 📂 Power BI File
-
-https://github.com/Khushi-yadav8757/Retail-Sales-dashboard-PracticeBI/blob/main/salesdashboard.pbix
+[Dashboard](https://github.com/Khushi-yadav8757/Retail-Sales-dashboard-PracticeBI/blob/main/dashboard.png)
