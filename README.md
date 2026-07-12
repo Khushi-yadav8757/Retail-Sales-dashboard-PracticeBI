@@ -1,6 +1,10 @@
 # 📊 Retail Customer Analytics Dashboard
 
-An interactive Power BI dashboard built to analyze retail sales and customer performance.
+An interactive Power BI dashboard for analyzing retail sales and customer insights.
+
+## 📸 Dashboard Preview
+
+![Dashboard Preview](https://raw.githubusercontent.com/Khushi-yadav8757/Retail-Sales-dashboard-PracticeBI/main/dashboard.png)
 
 ## 📌 Dashboard Includes
 
@@ -15,12 +19,12 @@ An interactive Power BI dashboard built to analyze retail sales and customer per
 - Country Filter
 - Product Category Filter
 
-## 🛠️ Built With
+## 🛠️ Tools Used
 
 - Microsoft Power BI
 - Power Query
 - DAX
 
-## 📸 Dashboard Preview
+## 📂 Power BI File
 
-(https://github.com/Khushi-yadav8757/Retail-Sales-dashboard-PracticeBI/blob/main/dashboard.png)
+🔗 https://github.com/Khushi-yadav8757/Retail-Sales-dashboard-PracticeBI/blob/main/salesdashboard.pbix
